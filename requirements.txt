@@ -1,0 +1,14 @@
+# Install with:  pip install -r requirements.txt
+# Once things work, pin exact versions with:  pip freeze > requirements.txt
+requests        # call the World Bank API and download the CSV
+pandas          # read and profile data in Python
+duckdb          # run our silver and gold SQL
+pyarrow         # read and write Parquet files
+boto3           # talk to AWS S3
+pymongo         # talk to MongoDB Atlas
+pytest          # run the checks in tests/
+python-dotenv   # load keys from the .env file
+certifi         # trusted certificates for the MongoDB Atlas TLS connection
+tabulate        # print neat tables in the terminal (quality report)
+streamlit       # the interactive dashboard (dashboard/app.py)
+plotly          # charts inside the Streamlit dashboard

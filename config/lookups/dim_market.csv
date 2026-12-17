@@ -1,0 +1,18 @@
+source_market_name,country_code,country_name,sales_region,market_tier
+United Arab Emirates,ARE,United Arab Emirates,Gulf (GCC),Tier 1
+KSA,SAU,Saudi Arabia,Gulf (GCC),Tier 1
+Qatar,QAT,Qatar,Gulf (GCC),Tier 2
+Kuwait,KWT,Kuwait,Gulf (GCC),Tier 2
+Bahrain,BHR,Bahrain,Gulf (GCC),Tier 3
+Oman,OMN,Oman,Gulf (GCC),Tier 1
+Egypt,EGY,Egypt,North Africa,Tier 2
+Morocco,MAR,Morocco,North Africa,Tier 1
+Jordan,JOR,Jordan,Levant & Iraq,Tier 3
+Lebanon,LBN,Lebanon,Levant & Iraq,Tier 3
+Iraq,IRQ,Iraq,Levant & Iraq,Tier 1
+Yemen,YEM,Yemen,Arabian Peninsula (non-GCC),Tier 1
+New York,USA,United States,North America,Tier 1
+Los Angeles,USA,United States,North America,Tier 1
+Chicago,USA,United States,North America,Tier 1
+Houston,USA,United States,North America,Tier 1
+Miami,USA,United States,North America,Tier 1

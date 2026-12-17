@@ -1,0 +1,13 @@
+source_channel_name,channel_name,channel_group,is_paid
+Meta,Meta (Facebook & Instagram),Paid Social,true
+Facebook,Meta (Facebook & Instagram),Paid Social,true
+Instagram,Meta (Facebook & Instagram),Paid Social,true
+TikTok,TikTok,Paid Social,true
+Snapchat,Snapchat,Paid Social,true
+LinkedIn,LinkedIn,Paid Social,true
+Google Search,Google Search,Paid Search,true
+Google Ads,Google Search,Paid Search,true
+Google Display,Google Display,Display,true
+YouTube,YouTube,Video,true
+Email,Email,Owned,false
+Website,Website,Owned,false
