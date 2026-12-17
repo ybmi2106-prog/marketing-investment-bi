@@ -212,7 +212,7 @@ For Tableau, open `dashboard/marketing_investment.twbx`.
 
 ## 12. AI use
 
-I used an AI assistant (Claude) during this project. I chose the business question, the datasets, the tech stack and the cloud setup, and I ran the pipeline against my own AWS and MongoDB accounts. The assistant helped me draft the Python scripts, SQL, tests, Tableau workbook, documentation and slides, and explained each step so I could check and present it. My prompt log is available on request.
+I used an AI agent to choose the topic in a way that helps my job aspiration and also to understand MongoDB and DuckDB implementation procedure.
 
 ## 13. Author
 
