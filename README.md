@@ -209,11 +209,7 @@ For Tableau, open `dashboard/marketing_investment.twbx`.
 - **Economic data is yearly.** Effects within a year aren't visible, and the World Bank has no figures for Yemen.
 - **Consumer confidence isn't included.** The World Bank doesn't publish it. OECD does, for some countries.
 - Next steps: add real ad-platform exports, monthly economic data, and a scheduled daily run.
-
-## 12. AI use
-
-I used an AI agent to choose the topic in a way that helps my job aspiration and also to understand MongoDB and DuckDB implementation procedure.
-
-## 13. Author
+  
+## 12. Author
 
 Yomi ([@ybmi2106-prog](https://github.com/ybmi2106-prog))
