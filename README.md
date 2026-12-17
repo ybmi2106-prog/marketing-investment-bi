@@ -212,4 +212,4 @@ For Tableau, open `dashboard/marketing_investment.twbx`.
   
 ## 12. Author
 
-Yomi ([@ybmi2106-prog](https://github.com/ybmi2106-prog))
+Yogesh Balasubramanian (100008167) ([@ybmi2106-prog](https://github.com/ybmi2106-prog))
